@@ -1,0 +1,26 @@
+# Salong Kubera
+
+> Salong Kubera är en frisör på Engelbrektsgatan 60 i Norberg med 4,6 av 5 i 54 Google-omdömen. Boka direkt.
+
+## Kontakt och plats
+- Adress: Engelbrektsgatan 60, 738 31 Norberg
+- Telefon: 0223-214 15
+- Karta: https://www.google.com/maps/place/?q=place_id:ChIJQU2EC93oXUYRAAq6S2KbBJc
+- Hemsida: https://EdwinThai.github.io/site-2b2477ca-1afa-4788-96a6-5e67eec097ce/
+
+## Öppettider
+- Måndag–fredag: 09:00–18:00
+- Lördag–söndag: stängt
+
+## Boka tid
+- Boka direkt på hemsidan: https://EdwinThai.github.io/site-2b2477ca-1afa-4788-96a6-5e67eec097ce/#tjanster (välj tjänst och tid; bekräftelse kommer med e-post).
+
+## Vanliga frågor
+- Hur bokar jag?
+  Välj en behandling i prislistan och tryck på Boka. Välj sedan frisör och en tid som passar, och fyll i dina uppgifter. Tiden är bokad direkt.
+- Kan jag avboka eller flytta min tid?
+  Ja. Anger du din e-post när du bokar får du en bekräftelse med en länk där du kan avboka. Vill du byta tid avbokar du och bokar en ny. Du kan också ringa oss.
+- Hur långt fram kan jag boka?
+  Upp till sex månader framåt, direkt här på sidan.
+- Varför står det "från" vid vissa priser?
+  Priset kan bero på hårets längd och tjocklek, och på vad behandlingen kräver. Fråga gärna om du vill veta mer innan ditt besök.
